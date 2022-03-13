@@ -49,7 +49,7 @@ export async function getServerSideProps(ctx) {
     }
 
     const Data = await
-        axios.get(`https://socialsmediacalendar.herokuapp.com/api/User?id=${id}`);
+        axios.get(`${process.env.Api_Base_Url}/api/User?id=${id}`);
     // axios.get(`http://localhost:3000/api/User?id=${id}`);
 
     return {
